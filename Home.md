@@ -1,5 +1,5 @@
 Welcome to the wiki for my portfolio website!  
-Project built upon this [GitHub repo](https://github.com/WebCifar/one-page-website-html-css-project-for-practice) from WebCifar.
+Project built upon this [GitHub repo](https://github.com/WebCifar/one-page-website-html-css-project-for-practice) from WebCifar.  
 The project is currently a work in progress, but my aim is to finish by mid-January.
 
 **Current Features:**

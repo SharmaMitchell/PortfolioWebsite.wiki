@@ -13,4 +13,6 @@ The project is currently a work in progress, but my aim is to finish by mid-Janu
 * Blog to write about ongoing projects' development
     * Separate pages, linked at top/hamburger
     * "Recent Blog Post" section on home page (Under about me)
+* Inline contact feature
+    * Enter message and email for me to respond, directly send to my inbox
 
